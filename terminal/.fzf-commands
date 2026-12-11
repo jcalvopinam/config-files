@@ -245,12 +245,44 @@ function glog2() {
 
 
 #----------------------------------------------------------------------------------
+# Shows git branch log
+#----------------------------------------------------------------------------------
+function gblog1() {
+  _git_check || return
+  git blog --date-order --abbrev --oneline --decorate --color --abbrev-commit \
+  --pretty=format:"%C(#D06860)%h%Creset -%C(yellow)%d%Creset %s %C(#6599CC)(%an)%Creset" | sed 's/Merged in //' $@ | \
+  _git_fzf_preview -e \
+    --header $'Search by hash/message/author\n ESC (exit)' \
+    --border-label '  glog1 ' --list-label '  Commits '\
+    --bind 'focus:transform-preview-label:printf " 󰍉 Previewing commits "' \
+    --bind "enter:execute-silent(git show {1} --pretty=format:'%H' --no-patch | tr -d '\n' | pbcopy)" \
+    --preview "git show {1} --color=always --abbrev --show-signature "
+}
+
+
+#----------------------------------------------------------------------------------
+# Shows git branch log only files
+#----------------------------------------------------------------------------------
+function gblog2() {
+  _git_check || return
+  git blog --date-order --abbrev --oneline --decorate --color --abbrev-commit \
+  --pretty=format:"%C(#D06860)%h%Creset -%C(yellow)%d%Creset %s %C(#6599CC)(%an)%Creset" | sed 's/Merged in //' $@ | \
+  _git_fzf_preview -e \
+    --header $'Search by hash/message/author\n ESC (exit)' \
+    --border-label '  glog1 ' --list-label '  Commits '\
+    --bind 'focus:transform-preview-label:printf " 󰍉 Previewing commits "' \
+    --bind "enter:execute-silent(git show {1} --pretty=format:'%H' --no-patch | tr -d '\n' | pbcopy)" \
+    --preview "git show --name-only {1} --color=always --abbrev --show-signature "
+}
+
+
+#----------------------------------------------------------------------------------
 # Shows git branches
 #----------------------------------------------------------------------------------
 function gbranch() {
   _git_check || return
   bash "$__fzf_git" branches |
-  _git_fzf -e \
+  _git_fzf_preview -e \
     --header-lines 1 \
     --border-label '  gbranch ' --list-label '  Branches ' \
     --bind 'focus:transform-preview-label:printf " 󰍉 Previewing commits "' \

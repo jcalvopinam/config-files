@@ -24,3 +24,5 @@
     interactive = auto
     status = auto
     ui = true
+[alias]
+    blog = log main..HEAD --oneline
