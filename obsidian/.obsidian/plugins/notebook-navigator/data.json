@@ -31,55 +31,58 @@
       "shortcuts": [],
       "navRainbow": {
         "mode": "foreground",
-        "balanceHueLuminance": true,
-        "separateThemeColors": true,
+        "intensity": 100,
         "shortcuts": {
-          "enabled": false,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "rgb"
+          "theme": "none"
         },
         "recent": {
-          "enabled": false,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "rgb"
+          "theme": "none"
         },
         "folders": {
-          "enabled": true,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "hue",
+          "theme": "custom-mxdrugye-rp21c0",
           "scope": "root"
         },
         "tags": {
-          "enabled": false,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "hue",
+          "theme": "none",
           "scope": "root"
         },
         "properties": {
-          "enabled": false,
-          "firstColor": "#ef4444",
-          "lastColor": "#8b5cf6",
-          "darkFirstColor": "#fb7185",
-          "darkLastColor": "#c084fc",
-          "transitionStyle": "hue",
+          "theme": "none",
           "scope": "root"
         }
       }
     }
   ],
   "vaultProfile": "default",
+  "navRainbowThemes": [
+    {
+      "id": "custom-mxdrugye-rp21c0",
+      "name": "Custom theme",
+      "stops": [
+        {
+          "color": "#ef4444",
+          "position": 0
+        },
+        {
+          "color": "#8b5cf6",
+          "position": 100
+        }
+      ],
+      "darkStops": [
+        {
+          "color": "#fb7185",
+          "position": 0
+        },
+        {
+          "color": "#c084fc",
+          "position": 100
+        }
+      ],
+      "separateDarkStops": true,
+      "transitionStyle": "hue",
+      "consistentBrightness": true
+    }
+  ],
   "vaultTitle": "navigation",
   "syncModes": {
     "vaultProfile": "synced",
@@ -103,6 +106,7 @@
     "calendarPlacement": "synced",
     "calendarLeftPlacement": "synced",
     "calendarWeeksToShow": "synced",
+    "defaultListMode": "synced",
     "compactItemHeight": "synced",
     "compactItemHeightScaleText": "synced",
     "featureImageSize": "synced",
@@ -178,6 +182,7 @@
   },
   "showReleaseNotes": true,
   "checkForUpdatesOnStart": true,
+  "showMarkdownPointBannerAtTop": true,
   "pinNavigationBanner": true,
   "showNoteCount": true,
   "separateNoteCounts": true,
@@ -199,7 +204,6 @@
   "showSectionIcons": true,
   "showShortcuts": true,
   "shortcutBadgeDisplay": "index",
-  "skipAutoScroll": false,
   "showRecentNotes": true,
   "hideRecentNotes": "none",
   "pinRecentNotesWithShortcuts": false,
@@ -218,6 +222,7 @@
   "folderNoteOpenLocation": "right-sidebar",
   "showNearestFolderNoteInSidebar": true,
   "showTags": true,
+  "tagSource": "all",
   "showTagIcons": true,
   "showAllTagsFolder": true,
   "showUntagged": true,
@@ -266,6 +271,7 @@
   "frontmatterColorField": "color",
   "frontmatterBackgroundField": "background",
   "frontmatterNameField": "",
+  "frontmatterNameFormat": "{{name}}",
   "frontmatterCreatedField": "",
   "frontmatterModifiedField": "",
   "frontmatterDateFormat": "",
@@ -307,11 +313,13 @@
   "prioritizeColoredFileTags": true,
   "showFileTagAncestors": false,
   "showFileTagsInCompactMode": false,
+  "fileTagClickSelectsTag": true,
   "showFileProperties": true,
   "colorFileProperties": true,
   "prioritizeColoredFileProperties": true,
   "showFilePropertiesInCompactMode": false,
   "showPropertiesOnSeparateRows": false,
+  "filePropertyClickSelectsProperty": true,
   "enablePropertyInternalLinks": true,
   "enablePropertyExternalLinks": true,
   "textCountDisplay": "none",
@@ -546,18 +554,21 @@
   "folderBackgroundColors": {},
   "folderSortOverrides": {},
   "folderTreeSortOverrides": {},
+  "folderChildOrder": {},
   "folderAppearances": {},
   "tagIcons": {},
   "tagColors": {},
   "tagBackgroundColors": {},
   "tagSortOverrides": {},
   "tagTreeSortOverrides": {},
+  "tagChildOrder": {},
   "tagAppearances": {},
   "propertyIcons": {},
   "propertyColors": {},
   "propertyBackgroundColors": {},
   "propertySortOverrides": {},
   "propertyTreeSortOverrides": {},
+  "propertyChildOrder": {},
   "propertyAppearances": {},
   "virtualFolderColors": {},
   "virtualFolderBackgroundColors": {},
@@ -588,8 +599,7 @@
     "#404040",
     "#404040"
   ],
-  "lastShownVersion": "3.4.3",
-  "rootFolderOrder": [],
+  "lastShownVersion": "3.6.1",
   "rootTagOrder": [],
   "rootPropertyOrder": []
 }
