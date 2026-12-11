@@ -54,6 +54,7 @@ keybind = alt+cmd+shift+left=resize_split:left,10
 keybind = alt+cmd+shift+right=resize_split:right,10
 keybind = alt+cmd+shift+up=resize_split:up,10
 keybind = alt+cmd+shift+down=resize_split:down,10
+keybind = super+v=paste_from_clipboard
 
 # Option + Delete: delete previous word
 keybind = alt+backspace=text:\x1b\x7f
@@ -69,6 +70,6 @@ keybind = alt+left=text:\x1b\x1b[D
 #-------------------------------------------------------------
 #macos-hidden = always
 #quick-terminal-size = 100%,50%
-#quick-terminal-position = top
-#quick-terminal-animation-duration = 0.15
+quick-terminal-position = top
+quick-terminal-animation-duration = 0.15
 #keybind = global:cmd+shift+t=toggle_quick_terminal
