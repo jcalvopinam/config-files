@@ -20,5 +20,6 @@
     "checkbox-styles",
     "editor"
   ],
-  "textFontFamily": "Lucida Grande,Atlassian Sans"
+  "textFontFamily": "Lucida Grande,Atlassian Sans",
+  "showRibbon": true
 }
